@@ -1,0 +1,235 @@
+/* ===============================
+   BASE RESET & GLOBALS
+================================ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+/* ===============================
+   LAYOUT
+================================ */
+
+.container {
+  max-width: 520px;
+  margin: 3rem auto;
+  padding: 1.5rem;
+}
+
+/* ===============================
+   TYPOGRAPHY
+================================ */
+
+h1 {
+  text-align: center;
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ===============================
+   CARD / FORM
+================================ */
+
+.card {
+  background: #ffffff;
+  padding: 1.25rem;
+  border-radius: 14px;
+  display: grid;
+  gap: 0.9rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  font-weight: 500;
+  gap: 0.3rem;
+}
+
+/* ===============================
+   INPUTS
+================================ */
+
+input {
+  padding: 0.55rem 0.6rem;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+
+button {
+  padding: 0.65rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: #4f46e5;
+  color: #ffffff;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background: #4338ca;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* ===============================
+   RESULTS SECTION
+================================ */
+
+.result {
+  background: #ffffff;
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.hidden {
+  display: none;
+}
+
+/* ===============================
+   MULTI-SUBJECT CARDS
+================================ */
+
+.subject-result {
+  border-left: 4px solid #4f46e5;
+  padding: 0.75rem 0.9rem;
+  border-radius: 8px;
+  margin-bottom: 0.7rem;
+  background: #f9fafb;
+  font-size: 0.9rem;
+}
+
+.subject-result.safe {
+  border-left-color: #16a34a;
+}
+
+.subject-result.short {
+  border-left-color: #dc2626;
+}
+
+.subject-result button {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  background: #ef4444;
+}
+
+.subject-result button:hover {
+  background: #dc2626;
+}
+
+/* ===============================
+   CTA / PAYMENT
+================================ */
+
+.cta {
+  text-align: center;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.note {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
+
+/* ===============================
+   PRINT / PDF EXPORT
+================================ */
+
+@media print {
+  body {
+    background: #ffffff;
+  }
+
+  form,
+  input,
+  button,
+  .cta {
+    display: none !important;
+  }
+
+  .container {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1 {
+    margin-bottom: 0.5rem;
+  }
+
+  .subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+  }
+
+  .result {
+    border: 1px solid #000;
+    box-shadow: none;
+    border-radius: 0;
+  }
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 480px) {
+  .container {
+    margin: 1.5rem auto;
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}

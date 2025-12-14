@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exam Survival Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <h1>Never Get Short of Attendance Again</h1>
+    <p class="subtitle">
+      Instantly check your attendance, know how many classes you can miss,
+      and download a clean exam-ready sheet — no login, no confusion.
+    </p>
+
+    <!-- PROBLEM STATEMENT -->
+    <section class="card" style="margin-bottom:1.5rem;">
+      <strong>Every student has faced this:</strong>
+      <ul style="margin-top:0.5rem; padding-left:1.2rem; font-size:0.9rem;">
+        <li>“Attendance short hai.”</li>
+        <li>“Kitni class miss kar sakte hain?”</li>
+        <li>Confusion just before exams.</li>
+      </ul>
+
+      <p style="margin-top:0.7rem; font-size:0.9rem;">
+        This tool gives you a clear answer in seconds.
+      </p>
+    </section>
+
+    <!-- FORM -->
+    <form id="attendanceForm" class="card">
+      <label>
+        Subject Name
+        <input type="text" id="subject" placeholder="e.g. Web Development" required>
+      </label>
+
+      <label>
+        Total Classes Conducted
+        <input type="number" id="totalClasses" min="1" required>
+      </label>
+
+      <label>
+        Classes Attended
+        <input type="number" id="attendedClasses" min="0" required>
+      </label>
+
+      <label>
+        Required Attendance (%)
+        <input type="number" id="requiredPercent" value="75" min="1" max="100" required>
+      </label>
+
+      <button type="submit">Check My Attendance</button>
+    </form>
+
+    <!-- RESULTS -->
+    <section id="results" class="result hidden">
+      <h2>Your Attendance Status</h2>
+      <div id="resultsList"></div>
+    </section>
+
+    <!-- CTA / PAYMENT -->
+    <section class="cta">
+      <p><strong>Get Your Exam Survival Sheet (PDF)</strong></p>
+      <p class="note">
+        A clean, printable sheet you can save or show during exam time.
+      </p>
+
+      <button id="payBtn">Unlock PDF for ₹49</button>
+      <button id="downloadPdf" class="hidden">Download PDF</button>
+
+      <p class="note">
+        (Demo payment – no real money is charged)
+      </p>
+    </section>
+
+    <!-- TRUST FOOTER -->
+    <footer style="text-align:center; margin-top:2rem; font-size:0.8rem; color:#6b7280;">
+      Built by a student, for students.<br>
+      No ads. No data tracking. Works offline.
+    </footer>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
